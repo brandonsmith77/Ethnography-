@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Black Identity and Politics – Ethnography Project</title>
+
+<style>
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+line-height:1.6;
+}
+
+header{
+background:#111;
+color:white;
+padding:30px;
+text-align:center;
+}
+
+nav{
+background:#333;
+padding:10px;
+text-align:center;
+}
+
+nav a{
+color:white;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.container{
+max-width:900px;
+margin:auto;
+background:white;
+padding:30px;
+}
+
+section{
+margin-bottom:40px;
+}
+
+h2{
+border-bottom:2px solid #ddd;
+padding-bottom:5px;
+}
+
+.quote{
+background:#f0f0f0;
+padding:15px;
+border-left:4px solid #444;
+margin:15px 0;
+}
+
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+a.source{
+display:block;
+margin-top:5px;
+font-size:14px;
+color:#444;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Black Identity and Political Perspectives</h1>
+<p>An Ethnographic Exploration of Everyday Conversations</p>
+</header>
+
+<nav>
+<a href="#intro">Introduction</a>
+<a href="#literature">Literature Review</a>
+<a href="#field">Field Description</a>
+<a href="#analysis">Preliminary Analysis</a>
+<a href="#documentary">Documentary</a>
+<a href="#references">References</a>
+</nav>
+
+<div class="container">
+
+<section id="intro">
+<h2>Introduction</h2>
+<p>
+Race and politics remain closely connected in the United States, especially in conversations
+within Black communities. In recent years, events involving policing, voting rights, racial justice
+movements, and political representation have made these discussions even more common in
+everyday life.
+</p>
+
+<p>
+I became interested in this topic because conversations about politics often appear naturally
+among people my age. These discussions usually begin casually—often through social media,
+news stories, or current political events—but quickly become deeper conversations about identity
+and fairness in society.
+</p>
+
+<p>
+From an anthropological perspective, these interactions show how culture and identity shape
+political understanding. This project explores how Black students interpret political issues
+and how these conversations appear in everyday spaces.
+</p>
+
+<p><strong>Research Questions</strong></p>
+<ul>
+<li>How do Black individuals talk about politics in everyday social settings?</li>
+<li>How do current political events influence conversations about Black identity?</li>
+</ul>
+
+</section>
+
+<section id="literature">
+<h2>Short Literature Review</h2>
+
+<p>
+Michael Dawson introduces the idea of <strong>"linked fate"</strong>, which suggests that many
+African Americans believe their individual success is connected to the success of the
+broader Black community. Because of this, political issues are often evaluated based on
+how they impact the group rather than only the individual.
+</p>
+<a class="source" href="https://press.princeton.edu/books/paperback/9780691102113/behind-the-mule" target="_blank">
+Source: Dawson – Behind the Mule
+</a>
+
+<p>
+Cathy Cohen argues that political engagement within Black communities often extends beyond
+traditional political institutions. Activism, organizing, and community conversations can all
+function as forms of political participation.
+</p>
+<a class="source" href="https://press.uchicago.edu/ucp/books/book/chicago/B/bo3629603.html" target="_blank">
+Source: Cohen – The Boundaries of Blackness
+</a>
+
+<p>
+Stuart Hall’s work on cultural identity suggests that identity is constantly shaped by
+history, culture, and social experience. Political events can influence how individuals
+understand their identity and their place in society.
+</p>
+<a class="source" href="https://pages.ucsd.edu/~bgoldfarb/ETHN103/Identity.pdf" target="_blank">
+Source: Hall – Who Needs Identity?
+</a>
+
+</section>
+
+<section id="field">
+<h2>Field Description</h2>
+
+<p>
+My field observations took place in shared social spaces on a university campus.
+These spaces included student lounges, outdoor seating areas, and study areas where
+students frequently gather to talk, relax, or work between classes.
+</p>
+
+<p>
+Political topics often appeared unexpectedly during casual conversations. In one
+discussion, students began reacting to a viral video related to political commentary
+about race. What started as a light conversation eventually turned into a discussion
+about representation in government.
+</p>
+
+<div class="quote">
+"When people talk about policies, it’s not just politics for us.
+A lot of those things affect our communities directly." – Jamal
+</div>
+
+<div class="quote">
+"Even when people say they aren’t into politics, we still end up talking about
+things that affect our lives." – Aaliyah
+</div>
+
+</section>
+
+<section id="analysis">
+<h2>Preliminary Analysis</h2>
+
+<p>
+A major pattern in these conversations is the connection between personal experience
+and political opinion. Many participants described becoming more politically aware
+after seeing how policies affected their communities.
+</p>
+
+<div class="quote">
+"I didn’t care about politics before, but once you see how things affect your
+community, you start paying attention." – Marcus
+</div>
+
+<p>
+Another observation is that people express mixed feelings about political
+participation. Some believe voting and activism are important, while others
+feel frustrated with the political system.
+</p>
+
+<div class="quote">
+"Voting matters, but sometimes it feels like bigger problems aren’t getting fixed."
+– Danielle
+</div>
+
+<p>
+Humor also appeared frequently in conversations about politics. Students often
+used jokes or memes before moving into more serious discussion. This suggests
+humor can be a way to process difficult political topics.
+</p>
+
+</section>
+
+<section id="documentary">
+<h2>Documentary Deliverable</h2>
+
+<p>
+The final part of this project is a 5–10 minute documentary-style video that captures
+the ethnographic research. The video will include observational footage of campus
+spaces and short interviews with students discussing their perspectives on identity
+and politics.
+</p>
+
+<p>
+Participants will give consent before being recorded, and they will have the option
+to remain anonymous. The goal of the documentary is to show how conversations about
+politics naturally occur in everyday interactions.
+</p>
+
+</section>
+
+<section id="references">
+<h2>References</h2>
+
+<ul>
+<li>Dawson, Michael C. <em>Behind the Mule: Race and Class in African-American Politics.</em></li>
+<li>Cohen, Cathy J. <em>The Boundaries of Blackness.</em></li>
+<li>Hall, Stuart. <em>Questions of Cultural Identity.</em></li>
+</ul>
+
+</section>
+
+</div>
+
+<footer>
+<p>Ethnography Project | Anthropology Course</p>
+</footer>
+
+</body>
+</html>
